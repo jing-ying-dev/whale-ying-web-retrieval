@@ -83,3 +83,7 @@ tests/        离线单测 + 真实响应夹具（arxiv_search.xml / crossref_se
 - 规格：`docs/规格-插件边界-20261205.md`（v4）
 - 机械检索的原始实测：`tmp/机械检索-数据.md`（流水 `1130-1`~`1130-4`）
 - robots 三态依据：RFC 9309 §2.3.1.2 / §2.3.1.4 / §2.4 / §2.5
+
+## 贡献者 / Contributors
+
+见 [CONTRIBUTORS.md](CONTRIBUTORS.md)，其中包括 AI 协作者（DeepSeek）—— GitHub 侧栏只统计提交作者，所以单独列在那里。
